@@ -12,3 +12,4 @@ All changes should be backwards-compatible with v0.6.0. Major enhancements are:
 - Node RealMemory in slurm.conf now defaults to ansible-derived value (was 1).
 - Testing massively expanded (see `molecule/`).
 - Adds `slurm-lib-pmi` package by default to to support use of `srun` with Intel MPI (see [Slurm docs](https://slurm.schedmd.com/mpi_guide.html#intel_srun)).
+- Support for slurm's "configless" mode with slurm.conf only on control node
