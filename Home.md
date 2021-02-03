@@ -13,3 +13,4 @@ All changes should be backwards-compatible with v0.6.0. Major enhancements are:
 - Testing massively expanded (see `molecule/`).
 - Adds `slurm-lib-pmi` package by default to to support use of `srun` with Intel MPI (see [Slurm docs](https://slurm.schedmd.com/mpi_guide.html#intel_srun)).
 - Support for slurm's "configless" mode with slurm.conf only on control node
+- Added the `openhpc_module_system_install` option to optionally skip installing the module system.
