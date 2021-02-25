@@ -1,6 +1,6 @@
 # What's New
 
-## v0.6.1: IN PROGRESS
+## v0.7.0: IN PROGRESS
 
 All changes should be backwards-compatible with v0.6.0. Major enhancements are:
 - Adds support for Centos 8 using OpenHPC v2.0 (note only Centos 8.2 is listed compatible on the OpenHPC wiki). Previously was only Centos 7 / OpenHPC v1.
